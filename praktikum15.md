@@ -1,4 +1,4 @@
-# XV praktikum: 
+# XV praktikum: Azure VM ja WSL
 Selles praktikumis sain katsetada Azure'i VM'iga. Sain ka tuletada meelde Linuxi käske ning seostada erinevaid VM'e. Probleeme tekkis Regiooni seadistamisega, sest Roosti millegipärast ei sobinud, seetõttu tuli Hispaania ja sellele sobis ainult see B seeria Image (sellel on samad kriteeriumid mis antud D seeriate omadel nii et loodan, et sobib).Kokku võttis praktikum 2 tundi umbes. 
 
 15-1:
